@@ -1,0 +1,29 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://postgres:5432/fintech
+    username: admin
+    password: admin
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+
+  flyway:
+    enabled: true
+
+  kafka:
+    bootstrap-servers: kafka:9092
+
+authorizer:
+  url: https://desafio.rivs.com.br
+
+jwt:
+  secret: 4c4f4e47415f43484156455f504152415f4f5f4445534146494f5f46494e544543485f32303236
+  expiration: 86400000
